@@ -1,4 +1,4 @@
-# ¡Proyecto FIS_2610_3513_G1!
+# ¡Devhub!
 
 ![license](https://img.shields.io/github/license/puj-course/FIS_2610_3513_G1)
 ![issues](https://img.shields.io/github/issues/puj-course/FIS_2610_3513_G1)
