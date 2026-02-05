@@ -24,7 +24,7 @@ git clone https://github.com/puj-course/FIS_2610_3513_G1.wiki.git
 cd FIS_2610_3513_G1.wiki
 # editar archivos .md
 git add .
-git commit -m "Actualizar wiki: <título>"
+git commit -m "elemento a modificar"
 git push
 
 
