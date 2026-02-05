@@ -5,15 +5,15 @@
 ![stars](https://img.shields.io/github/stars/puj-course/FIS_2610_3513_G1?style=social)
 
 Resumen
-Breve descripción: Este repositorio contiene el trabajo del equipo G1 para el curso FIS_2610_3513. Aquí encontrarás la definición del problema, el enfoque del proyecto, la propuesta de valor y la segmentación de clientes.
+Breve descripción: Plataforma orientada a la preparación de entrevistas técnicas para estudiantes y profesionales de Ingeniería de Sistemas. Navega por las secciones de la wiki para ver la definición del problema, características del proyecto, propuesta de valor, segmento de clientes y el equipo.
 
 Índice
-- [Caracteristicas del proyecto](Características del proyecto)
-- [Definición de problema](Definición de problema)
-- [Enfoque del proyecto](Enfoque del proyecto)
-- [Propuesta de valor](Propuesta de valor)
-- [Segmentacion de clientes](Segmentacion de clientes)
-- [Wiki Devhub](Wiki Devhub)
+- [Caracteristicas del proyecto]
+- [Definición de problema]
+- [Enfoque del proyecto]
+- [Propuesta de valor]
+- [Segmentacion de clientes]
+- [Wiki Devhub]
 
 Cómo usar esta wiki
 - Navega por las secciones desde el índice.
