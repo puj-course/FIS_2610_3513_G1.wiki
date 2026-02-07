@@ -6,7 +6,7 @@ DevHub está orientado a distintos perfiles que comparten la necesidad de prepar
 - 🧑‍🎓 Recién graduados con poca o nula experiencia laboral, en búsqueda de un área específica donde practicar y fortalecer sus conocimientos técnicos.
 - 💼 Personas en búsqueda de empleo en el sector tecnológico, interesadas en pulir habilidades, identificar brechas de conocimiento y reforzar conceptos clave.
 - 🧠 Profesionales que desean una preparación técnica específica para procesos de selección o cambios de rol dentro del sector.
-- 🔄 Personas en transición de carrera, que buscan adquirir experiencia práctica y familiarizarse con las exigencias del entorno tecnológico**.
+- 🔄 Personas en transición de carrera, que buscan adquirir experiencia práctica y familiarizarse con las exigencias del entorno tecnológico.
 
 Este enfoque permite que DevHub atienda un mercado diverso y en crecimiento, adaptando la experiencia a las necesidades reales de cada perfil.
 
