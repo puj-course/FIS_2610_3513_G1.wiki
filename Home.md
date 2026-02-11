@@ -6,12 +6,13 @@ Breve descripción: Plataforma orientada a la preparación de entrevistas técni
 Plataforma orientada a la preparación de entrevistas técnicas para estudiantes y profesionales de Ingeniería de Sistemas. Navega por las secciones de la wiki para ver la definición del problema, características del proyecto, propuesta de valor, segmento de clientes y el equipo.
 
 Índice
-- [Caracteristicas del proyecto]
-- [Definición de problema]
-- [Enfoque del proyecto]
-- [Propuesta de valor]
-- [Segmentacion de clientes]
-- [Wiki Devhub]
+- [[Características del proyecto]]
+- [[Definición de problema]]
+- [[Enfoque del proyecto]]
+- [[Propuesta de valor]]
+- [[Segmentación de clientes]]
+- [[Wiki Devhub]]
+- [[Lean Canvas]]
 Cómo usar esta wiki
 - Navega por las secciones desde el índice.
 - Si quieres contribuir a la wiki, clona la wiki localmente:
