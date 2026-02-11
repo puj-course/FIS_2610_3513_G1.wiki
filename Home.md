@@ -13,6 +13,7 @@ Plataforma orientada a la preparación de entrevistas técnicas para estudiantes
 - [[Segmentación de clientes]]
 - [[Wiki Devhub]]
 - [[Lean Canvas]]
+
 Cómo usar esta wiki
 - Navega por las secciones desde el índice.
 - Si quieres contribuir a la wiki, clona la wiki localmente:
