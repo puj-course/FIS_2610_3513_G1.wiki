@@ -1,7 +1,7 @@
 ![issues](https://img.shields.io/github/issues/puj-course/FIS_2610_3513_G1)
 ![stars](https://img.shields.io/github/stars/puj-course/FIS_2610_3513_G1?style=social)
 
-Resumen
+
 Breve descripción: Plataforma orientada a la preparación de entrevistas técnicas para estudiantes y profesionales de Ingeniería de Sistemas. Navega por las secciones de la wiki para ver la definición del problema, características del proyecto, propuesta de valor, segmento de clientes y el equipo.
 Plataforma orientada a la preparación de entrevistas técnicas para estudiantes y profesionales de Ingeniería de Sistemas. Navega por las secciones de la wiki para ver la definición del problema, características del proyecto, propuesta de valor, segmento de clientes y el equipo.
 
