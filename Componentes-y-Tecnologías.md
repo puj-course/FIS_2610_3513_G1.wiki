@@ -8,6 +8,7 @@ Se incorporara a Bun como runtime, es decir, como el motor que ejecuta el códig
 
 ### Responsabilidades
 Ana Maria Murcia
+
 Ivan Santiago Lastra
 
 
@@ -19,7 +20,7 @@ Ivan Santiago Lastra
 
 ### Lógica de negocio
 
-# Base de Datos
+#  Base de Datos
 
 ### Motor de BD
 Como motor de la base de datos fue eligido MongoDB ya que es una una base de datos de documentos que ofrece una gran escalabilidad, flexibilidad, y un modelo de consultas e indexación avanzado
