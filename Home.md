@@ -9,12 +9,14 @@ A continuación, encontrarás el índice completo de la documentación del proye
 
 Índice
 - [[Visión general del proyecto]]
-- [[Definición de problema]]
-- [[Enfoque del proyecto]]
+- [[Gestión de Requerimientos]]
+- [[Arquitectura y Diseño]]
 - [[Propuesta de valor]]
-- [[Segmentación de clientes]]
-- [[Wiki Devhub]]
-- [[Lean Canvas]]
+- [[Componentes y Tecnologías]]
+- [[Diagramas del Sistema]
+- [[Modelo de Inteligencia Artificial]]
+- [[DevOps y Automatización]]
+- [[Métricas de Calidad]]
 
 Cómo usar esta wiki
 - Navega por las secciones desde el índice.
