@@ -8,7 +8,7 @@ Bienvenido a la wiki oficial de DEVHUB, plataforma orientada a la preparación d
 A continuación, encontrarás el índice completo de la documentación del proyecto.
 
 Índice
-- [[Características del proyecto]]
+- [[Visión general del proyecto]]
 - [[Definición de problema]]
 - [[Enfoque del proyecto]]
 - [[Propuesta de valor]]
