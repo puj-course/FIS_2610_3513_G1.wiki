@@ -11,22 +11,35 @@ Proveer la interfaz de usuario interactiva.
 
 Consumir la API REST del backend mediante peticiones HTTP.
 
-Gestionar el enrutamiento del lado del cliente mediante Next.js).
+Gestionar el enrutamiento del lado del cliente mediante Next.js.
 
 # Backend
 
 ### Servicios
 
+Implementan la lógica de negocio para la gestión de usuarios, preguntas, evaluaciones y resultados.
+Exponen los endpoints HTTP que reciben y responden a las peticiones del frontend.
+     
 ### Controladores
 
+Exponen los endpoints HTTP que reciben y responden a las peticiones del frontend.
+
 ### Lógica de negocio
+
+Procesa las respuestas de los usuarios, calcula puntuaciones, recomienda áreas de mejora y gestiona el catálogo de preguntas técnicas.
+
 
 #  Base de Datos
 
 ### Motor de BD
-Como motor de la base de datos fue eligido MongoDB ya que es una una base de datos de documentos que ofrece una gran escalabilidad, flexibilidad, y un modelo de consultas e indexación avanzado
+Como motor de la base de datos fue eligido MongoDB ya que es una una base de datos de documentos que ofrece una gran escalabilidad, flexibilidad, y un modelo de consultas e indexación avanzado.
 
 ### Modelo de datos
+
+Esquema flexible basado en documentos BSON, ideal para la naturaleza variable de:
+-Preguntas técnicas, que pueden tener diferentes formatos, tal como opción múltiple, código, texto,etc.
+-Respuestas de usuarios.
+-Perfiles de usuario con diferentes atributos.
 
 ### Relaciones
 
