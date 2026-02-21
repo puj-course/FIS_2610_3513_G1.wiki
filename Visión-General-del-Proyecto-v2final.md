@@ -48,6 +48,7 @@ Ana María Murcia
 
 Lucas Fuentes
 
+### Segmentacion de clientes
 
 DevHub está orientado a distintos perfiles que comparten la necesidad de prepararse de manera efectiva para entrevistas técnicas y mejorar su empleabilidad en el sector tecnológico:
 
