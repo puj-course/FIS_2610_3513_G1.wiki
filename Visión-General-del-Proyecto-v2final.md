@@ -14,7 +14,7 @@ La plataforma está orientada a fortalecer habilidades técnicas mediante la pr�
 
 DevHub no solo se centra en el conocimiento técnico, sino también en la confianza y preparación integral del candidato. A través de la interacción con otros usuarios, la retroalimentación y el aprendizaje colaborativo, los participantes pueden identificar brechas en su conocimiento, reforzar conceptos clave y comprender qué es lo que realmente buscan las empresas del sector tecnológico.
 
-Además, la plataforma busca acercar a los usuarios a la realidad del mercado laboral colombiano, brindando una visión clara de las habilidades más demandadas, los tipos de preguntas más frecuentes y las expectativas de las empresas en áreas como desarrollo de software, ciberseguridad, inteligencia artificial, computación móvil, entre otras.
+La plataforma busca acercar a los usuarios a la realidad del mercado laboral colombiano, brindando una visión clara de las habilidades más demandadas, los tipos de preguntas más frecuentes y las expectativas de las empresas en áreas como desarrollo de software, ciberseguridad, inteligencia artificial, computación móvil, entre otras.
 
 
 
