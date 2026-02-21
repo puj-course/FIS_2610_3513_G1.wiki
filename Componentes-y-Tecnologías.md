@@ -7,10 +7,11 @@ Se incorporara a Bun como runtime, es decir, como el motor que ejecuta el códig
 
 
 ### Responsabilidades
-Ana Maria Murcia
+Proveer la interfaz de usuario interactiva.
 
-Ivan Santiago Lastra
+Consumir la API REST del backend mediante peticiones HTTP.
 
+Gestionar el enrutamiento del lado del cliente mediante Next.js).
 
 # Backend
 
