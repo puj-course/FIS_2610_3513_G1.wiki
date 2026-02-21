@@ -25,6 +25,18 @@ Una de las causas centrales de esta brecha son las entrevistas técnicas, especi
 
 Nuestro proyecto busca atender esta problemática ofreciendo un entorno de práctica y retroalimentación que permita a los candidatos mejorar tanto sus habilidades técnicas como su capacidad para comunicar soluciones con calma y claridad.
 
+### Beneficios para el usuario
+
+Preparación focalizada según tu perfil y las áreas que te interesan.
+
+Mejora del razonamiento técnico y la capacidad de explicar soluciones.
+
+Entorno colaborativo que facilita el aprendizaje práctico y la confianza para enfrentar procesos de selección.
+
+
+### Diseño y accesibilidad
+La plataforma prioriza interfaces claras, componentes responsivos y prácticas de accesibilidad para asegurar una experiencia inclusiva en distintos dispositivos.
+
 
 # Propuesta de valor
 DevHub se diferencia como una plataforma de preparación para entrevistas técnicas que permite a estudiantes y profesionales practicar preguntas de múltiples áreas del sector tecnológico, adaptadas a su perfil, intereses y objetivos profesionales.
@@ -33,6 +45,13 @@ Además de la práctica individual, DevHub incorpora un espacio de interacción 
 
 A diferencia de otras plataformas centradas únicamente en ejercicios aislados o en un solo campo específico, DevHub integra práctica técnica multidisciplinaria y colaboración activa, acercando la preparación al contexto real del mercado laboral . Este enfoque fortalece no solo el conocimiento técnico, sino también el razonamiento lógico, la capacidad de explicación y la confianza del usuario , habilidades clave para destacar en procesos de selección.
 
+
+### Gamificación y recompensas
+Incluye un sistema de puntaje que recompensa la participación:
+
+Acumulación de puntos por preguntas respondidas, por ayudar a otros usuarios y por contribuciones relevantes.
+
+Puntos canjeables por beneficios dentro de la plataforma (acceso a contenido exclusivo, distintivos, etc.).
 
 # Stakeholders
 
