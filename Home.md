@@ -1,5 +1,7 @@
 ![issues](https://img.shields.io/github/issues/puj-course/FIS_2610_3513_G1)
 ![stars](https://img.shields.io/github/stars/puj-course/FIS_2610_3513_G1?style=social)
+
+
 <img width="623" height="420" alt="image" src="https://github.com/user-attachments/assets/59e2b71d-e00f-4bd4-8ab0-864a3bdacb92" />
 
 
