@@ -6,11 +6,11 @@ Ofrecer un espacio práctico y colaborativo donde los usuarios puedan mejorar su
 
 DevHub es una plataforma digital práctica diseñada para personas interesadas en ingresar, crecer o consolidarse en el sector tecnológico en Colombia 🇨🇴💻. Surge como respuesta a la brecha existente entre la formación académica tradicional y las exigencias reales del mercado laboral, especialmente en los procesos de selección para roles tecnológicos.
 
-La plataforma está orientada a fortalecer habilidades técnicas🧠⚙️ mediante la práctica constante de preguntas y ejercicios similares a los utilizados en entrevistas reales, permitiendo a los usuarios prepararse de manera estructurada y enfocada según su perfil, intereses y aspiraciones profesionales.
+La plataforma está orientada a fortalecer habilidades técnicas mediante la práctica constante de preguntas y ejercicios similares a los utilizados en entrevistas reales, permitiendo a los usuarios prepararse de manera estructurada y enfocada según su perfil, intereses y aspiraciones profesionales.
 
-DevHub no solo se centra en el conocimiento técnico, sino también en la confianza y preparación integral del candidato 💬✅. A través de la interacción con otros usuarios, la retroalimentación y el aprendizaje colaborativo, los participantes pueden identificar brechas en su conocimiento, reforzar conceptos clave y comprender qué es lo que realmente buscan las empresas del sector tecnológico.
+DevHub no solo se centra en el conocimiento técnico, sino también en la confianza y preparación integral del candidato. A través de la interacción con otros usuarios, la retroalimentación y el aprendizaje colaborativo, los participantes pueden identificar brechas en su conocimiento, reforzar conceptos clave y comprender qué es lo que realmente buscan las empresas del sector tecnológico.
 
-Además, la plataforma busca acercar a los usuarios a la realidad del mercado laboral colombiano 📊, brindando una visión clara de las habilidades más demandadas, los tipos de preguntas más frecuentes y las expectativas de las empresas en áreas como desarrollo de software, ciberseguridad, inteligencia artificial, computación móvil, entre otras.
+Además, la plataforma busca acercar a los usuarios a la realidad del mercado laboral colombiano, brindando una visión clara de las habilidades más demandadas, los tipos de preguntas más frecuentes y las expectativas de las empresas en áreas como desarrollo de software, ciberseguridad, inteligencia artificial, computación móvil, entre otras.
 
 
 
@@ -35,6 +35,16 @@ Iván Santiago Lastra
 Ana María Murcia	
 
 Lucas Fuentes
+
+
+DevHub está orientado a distintos perfiles que comparten la necesidad de prepararse de manera efectiva para entrevistas técnicas y mejorar su empleabilidad en el sector tecnológico:
+
+Estudiantes de carreras en tecnologías de la información en semestres avanzados, que requieren espacios de práctica accesibles y alineados con entrevistas reales.
+Recién graduados con poca o nula experiencia laboral, en búsqueda de un área específica donde practicar y fortalecer sus conocimientos técnicos.
+Personas en búsqueda de empleo en el sector tecnológico, interesadas en pulir habilidades, identificar brechas de conocimiento y reforzar conceptos clave.
+Profesionales que desean una preparación técnica específica para procesos de selección o cambios de rol dentro del sector.
+Personas en transición de carrera, que buscan adquirir experiencia práctica y familiarizarse con las exigencias del entorno tecnológico.
+Este enfoque permite que DevHub atienda un mercado diverso y en crecimiento, adaptando la experiencia a las necesidades reales de cada perfil.
 
 # Referencias
 
