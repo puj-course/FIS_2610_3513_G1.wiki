@@ -52,10 +52,11 @@ Lucas Fuentes
 
 DevHub está orientado a distintos perfiles que comparten la necesidad de prepararse de manera efectiva para entrevistas técnicas y mejorar su empleabilidad en el sector tecnológico:
 
-Estudiantes de carreras en tecnologías de la información en semestres avanzados, que requieren espacios de práctica accesibles y alineados con entrevistas reales.
+-Estudiantes de carreras en tecnologías de la información en semestres avanzados, que requieren espacios de práctica accesibles y alineados con entrevistas reales.
 
-Recién graduados con poca o nula experiencia laboral, en búsqueda de un área específica donde practicar y fortalecer sus conocimientos técnicos.
-Personas en búsqueda de empleo en el sector tecnológico, interesadas en pulir habilidades, identificar brechas de conocimiento y reforzar conceptos clave.
+-Recién graduados con poca o nula experiencia laboral, en búsqueda de un área específica donde practicar y fortalecer sus conocimientos técnicos.
+
+-Personas en búsqueda de empleo en el sector tecnológico, interesadas en pulir habilidades, identificar brechas de conocimiento y reforzar conceptos clave.
 
 -Profesionales que desean una preparación técnica específica para procesos de selección o cambios de rol dentro del sector.
 
