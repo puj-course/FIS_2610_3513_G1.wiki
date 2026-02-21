@@ -1,4 +1,4 @@
-# Características del proyecto
+# Visión general del proyecto
 
 **DevHub** — Plataforma digital orientada a estudiantes y profesionales de Ingeniería de Sistemas que buscan prepararse para entrevistas técnicas en el sector tecnológico.
 
