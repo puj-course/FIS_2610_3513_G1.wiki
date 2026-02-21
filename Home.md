@@ -1,5 +1,6 @@
 ![issues](https://img.shields.io/github/issues/puj-course/FIS_2610_3513_G1)
 ![stars](https://img.shields.io/github/stars/puj-course/FIS_2610_3513_G1?style=social)
+<img width="623" height="420" alt="image" src="https://github.com/user-attachments/assets/59e2b71d-e00f-4bd4-8ab0-864a3bdacb92" />
 
 
 Bienvenido a la wiki oficial de DEVHUB, plataforma orientada a la preparación de entrevistas técnicas para estudiantes y profesionales de Ingeniería de Sistemas. Navega por las secciones de la wiki para ver la definición del problema, características del proyecto, propuesta de valor, segmento de clientes y el equipo.
