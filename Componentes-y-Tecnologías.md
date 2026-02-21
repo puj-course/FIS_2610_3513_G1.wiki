@@ -43,9 +43,15 @@ Esquema flexible basado en documentos BSON, ideal para la naturaleza variable de
 
 ### Relaciones
 
+Se manejan mediante documentos embebidos para datos que siempre se consultan juntos por ejemplo como opciones dentro de una pregunta.
+
+El purto que se esta manejando en la base de datos es el Puerto 27017, el cual es el estandar para MongoDB
+
+
 # Automatización
 
 ### GitHub Actions
+
 
 ### SonarQube
 
