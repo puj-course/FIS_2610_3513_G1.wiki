@@ -1,6 +1,10 @@
 # Objetivo del sistema
 
-Ofrecer un espacio práctico y colaborativo donde los usuarios puedan mejorar su desempeño en entrevistas técnicas mediante práctica guiada, retroalimentación y recursos organizados por áreas de conocimiento. Mejorar la empleabilidad de estudiantes y profesionales del área tecnológica mediante una preparación integral, práctica y alineada con entrevistas de trabajo reales, facilitando su transición hacia el mundo laboral y aumentando sus oportunidades de éxito.
+Ofrecer un espacio práctico y colaborativo donde los usuarios puedan mejorar su desempeño en entrevistas técnicas mediante práctica guiada, retroalimentación y recursos organizados por áreas de conocimiento.
+
+Mejorar la empleabilidad de estudiantes y profesionales del área tecnológica mediante una preparación integral.
+
+Generar prácticas alineadas con entrevistas de trabajo reales, facilitando la transición hacia el mundo laboral y aumentando las oportunidades de éxito.
 
 # Alcance
 
