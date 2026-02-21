@@ -21,17 +21,24 @@ Una de las causas centrales de esta brecha son las entrevistas técnicas, especi
 
 Nuestro proyecto busca atender esta problemática ofreciendo un entorno de práctica y retroalimentación que permita a los candidatos mejorar tanto sus habilidades técnicas como su capacidad para comunicar soluciones con calma y claridad.
 
-Referencias
-
-Universidad EAFIT. (2025). Educación superior y mercado laboral en Colombia: desafíos y oportunidades en un entorno de transformación. Recuperado de: https://universidadeafit.widen.net/s/cwqzrnfznb/reporte-tendencia-2025
-Behroozi, M., Shirolkar, S., Barik, T., Parnin., & Parnin, C. (2020). Does stress impact technical interview performance? Recuperado de: https://chrisparnin.me/pdf/stress_FSE_20.pdf
 
 # Stakeholders
 
 Lorenzo Ramírez	
-Adam Kalel Ordoñez	
+
+Adam Kalel Ordoñez
+	
 Richard Castillo	
+
 Iván Santiago Lastra	
+
 Ana María Murcia	
+
 Lucas Fuentes
+
+# Referencias
+
+Universidad EAFIT. (2025). Educación superior y mercado laboral en Colombia: desafíos y oportunidades en un entorno de transformación. Recuperado de: https://universidadeafit.widen.net/s/cwqzrnfznb/reporte-tendencia-2025
+Behroozi, M., Shirolkar, S., Barik, T., Parnin., & Parnin, C. (2020). Does stress impact technical interview performance? Recuperado de: https://chrisparnin.me/pdf/stress_FSE_20.pdf
+
 
