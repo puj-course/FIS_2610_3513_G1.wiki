@@ -1,7 +1,7 @@
 # Frontend
 
 ### Tecnología utilizada
-Para el frontend se usara Next.js con Bun porqueya que proporcioa una base moderna, rápida y estructurada para desarrollar la experiencia de usuario. Next.js es un framework de React para desarrollar aplicaciones web de alto rendimiento, combinando renderizado en servidor y en cliente para mejorar el tiempo de carga inicial y la estructura del proyecto desde el principio.
+Para el frontend se usara Next.js con Bun ya que proporcioa una base moderna, rápida y estructurada para desarrollar la experiencia de usuario. Next.js es un framework de React para desarrollar aplicaciones web de alto rendimiento, combinando renderizado en servidor y en cliente para mejorar el tiempo de carga inicial y la estructura del proyecto desde el principio.
 
 Se incorporara a Bun como runtime, es decir, como el motor que ejecuta el código JavaScript/TypeScript y administra las dependencias y los procesos para que la aplicación funcione. Fue elegido ya que genera un flujo de desarrollo más rápido, instala dependencias más rápido, compila más rápido, recarga en caliente más rápido, ademas de adaptarse al backend y a la base de datos de manera eficiente.
 
