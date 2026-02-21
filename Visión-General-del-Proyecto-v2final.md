@@ -1,7 +1,9 @@
-Objetivo del sistema
+# Objetivo del sistema
+
 Ofrecer un espacio práctico y colaborativo donde los usuarios puedan mejorar su desempeño en entrevistas técnicas mediante práctica guiada, retroalimentación y recursos organizados por áreas de conocimiento. Mejorar la empleabilidad de estudiantes y profesionales del área tecnológica mediante una preparación integral, práctica y alineada con entrevistas de trabajo reales, facilitando su transición hacia el mundo laboral y aumentando sus oportunidades de éxito.
 
-Alcance
+# Alcance
+
 DevHub es una plataforma digital práctica diseñada para personas interesadas en ingresar, crecer o consolidarse en el sector tecnológico en Colombia 🇨🇴💻. Surge como respuesta a la brecha existente entre la formación académica tradicional y las exigencias reales del mercado laboral, especialmente en los procesos de selección para roles tecnológicos.
 
 La plataforma está orientada a fortalecer habilidades técnicas🧠⚙️ mediante la práctica constante de preguntas y ejercicios similares a los utilizados en entrevistas reales, permitiendo a los usuarios prepararse de manera estructurada y enfocada según su perfil, intereses y aspiraciones profesionales.
@@ -12,7 +14,7 @@ Además, la plataforma busca acercar a los usuarios a la realidad del mercado la
 
 
 
-Problema que se busca resolver
+# Problema que se busca resolver
 El desempleo y la brecha entre las capacidades adquiridas en la educación superior y las demandas reales del mercado laboral en Colombia afectan de manera significativa a jóvenes que aún cursan o que recientemente culminaron sus estudios universitarios. Un reporte de la Universidad EAFIT sobre la relación entre la educación superior y el mercado laboral en Colombia destaca dos datos relevantes: 2 de cada 10 jóvenes tienen dificultades para encontrar empleo y el 22% de los empleadores reporta dificultades para cubrir vacantes en tecnologías de la información y datos, mientras que el 19% reporta problemas similares en áreas relacionadas con la ingeniería (Universidad EAFIT, 2025).
 
 Una de las causas centrales de esta brecha son las entrevistas técnicas, especialmente en el área de Ingeniería de Sistemas. Durante estas pruebas, muchas personas experimentan ansiedad, estrés y presión por responder con rapidez, lo que puede priorizar la velocidad por encima de la calidad y la claridad en la solución. Esta dinámica reduce la capacidad de los candidatos para demostrar su razonamiento, habilidades comunicativas y conocimiento profundo, y puede llevar a decisiones de selección que no reflejan con exactitud el potencial real del postulante (Behroozi et al., 2020).
