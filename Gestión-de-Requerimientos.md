@@ -5,6 +5,22 @@ Lean canvas usado como plantilla para estructurar de manera mas viable la idea d
 
 # Casos de Uso / Historias de Usuario
 
+HU1: Como estudiante o profesional, quiero registrarme en la plataforma para poder acceder a las funcionalidades de práctica.
+
+HU2: Como usuario registrado, quiero iniciar sesión para acceder a mi perfil y prácticas.
+
+HU03: Como administrador, quiero poder agregar preguntas de la base de datos para mantener el banco de preguntas actualizado.
+
+HU04: Como administrador de DevOps, quiero que las contraseñas de los usuarios estén protegidas, para garantizar la seguridad de la información almacenada en la DBS de la plataforma.
+
+HU05: Como usuario registrado de DevHub Quiero visualizar preguntas organizadas por categoría tecnológica Para practicar específicamente en el área que quiero mejorar.
+
+HU06: Como usuario registrado de la plataforma Devhub Quiero filtrar preguntas/ejercicios por nivel (básico, intermedio, avanzado) Para practicar según mi nivel actual y mejorar mis habilidades.
+
+HU07: Como usuario de Devhub Quiero que la plataforma cargue rápido y sin demoras, incluso cuando haya muchos usuarios conectados al mismo tiempo Para navegar en la página de forma fluida, sin interrupciones ni frustración.
+
+HU08: Como usuario activo de la plataforma Quiero que el sistema esté disponible en todo momento Para poder acceder a mis prácticas y simulaciones sin interrupciones
+
 # Actores
 
 # Descripción
