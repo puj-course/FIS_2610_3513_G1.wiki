@@ -51,8 +51,14 @@ El purto que se esta manejando en la base de datos es el Puerto 27017, el cual e
 # Automatización
 
 ### GitHub Actions
-
+GitHub Actions es una herramienta de integración y despliegue continuo (CI/CD) que permite automatizar tareas dentro de un repositorio de GitHub. El flujo de trabajo se basa en un archivo YAML en el que se definen las acciones que se deben ejecutar cuando ocurren determinados eventos.
 
 ### SonarQube
+SonarQube es una plataforma de análisis estático de código que permite evaluar la calidad del software, teniendo diversas funciones de analizar el código para detectar:
+-bugs
+-vulnerabilidades de seguridad
+-duplicación de código
+-problemas de mantenibilidad
 
 ### Docker
+Docker es una plataforma que permite empaquetar una aplicación y sus dependencias en contenedores, garantizando que el software funcione igual en cualquier entorno, evita problemas de configuración y facilita el despliegue de la aplicación.
