@@ -19,7 +19,17 @@ HU06: Como usuario registrado de la plataforma Devhub Quiero filtrar preguntas/e
 
 HU07: Como usuario de Devhub Quiero que la plataforma cargue rápido y sin demoras, incluso cuando haya muchos usuarios conectados al mismo tiempo Para navegar en la página de forma fluida, sin interrupciones ni frustración.
 
-HU08: Como usuario activo de la plataforma Quiero que el sistema esté disponible en todo momento Para poder acceder a mis prácticas y simulaciones sin interrupciones
+HU08: Como usuario activo de la plataforma Quiero que el sistema esté disponible en todo momento Para poder acceder a mis prácticas y simulaciones sin interrupciones.
+
+HU09: Como usuario, quiero ver la respuesta correcta de una pregunta después de responderla para comparar mi resultado y aprender de mis errores.
+
+HU10: Como usuario, quiero agregar una reseña a la pregunta para compartir mi opinión.
+
+HU11: Como usuario, quiero visualizar las reseñas de una pregunta para conocer las opiniones y comentarios de otros usuarios sobre la pregunta.
+
+HU12: Como usuario, quiero ver el listado de preguntas que ya he respondido, para ver que temas ya he abarcado.
+
+HU13: Como usuario, quiero ver cuántas preguntas he respondido sobre el total de preguntas para evidenciar mi progreso.
 
 # Actores
 
