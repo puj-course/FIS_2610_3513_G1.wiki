@@ -31,6 +31,20 @@ HU12: Como usuario, quiero ver el listado de preguntas que ya he respondido, par
 
 HU13: Como usuario, quiero ver cuántas preguntas he respondido sobre el total de preguntas para evidenciar mi progreso.
 
+HU14:Como usuario, quiero ganar puntos cada vez que respondo una pregunta correctamente dependiendo su dificultad, para que mi esfuerzo se vea reflejado de manera justa en mi progreso.
+
+HU15: Como usuario, quiero visualizar mi puntaje total acumulado en mi perfil, para llevar un seguimiento claro de mi progreso dentro de la plataforma.
+
+HU16: Como usuario, quiero consultar un ranking de usuarios ordenado por puntaje, para compararme con otros y motivarme a mejorar mi desempeño.
+
+HU17: Como usuario quiero poder ver la pantalla de home para iniciar mi recorrido por devhub.
+
+HU18: Como usuario quiero poder comentar en la comunidad para compartir mi experiencia.
+
+HU19: Como usuario quiero poder ver los comentarios de la comunidad para ver las experiencias de los demás.
+
+HU20: Como usuario quiero poder ver las preguntas frecuentes para solucionar mis dudas acerca de la plataforma.
+
 # Actores
 
 # Descripción
