@@ -1,5 +1,5 @@
 # Diagrama de clases
-<img width="2632" height="1102" alt="Clases" src="https://github.com/user-attachments/assets/629235a9-64e3-43f9-bdc1-b80ecda7d10f" />
+<img width="2632" height="902" alt="Clases" src="https://github.com/user-attachments/assets/629235a9-64e3-43f9-bdc1-b80ecda7d10f" />
 
 # Diagrama de base de datos
 <img width="725" height="636" alt="image" src="https://github.com/user-attachments/assets/7ffbdb92-4ddc-4771-9da9-6904d30c1bec" />
