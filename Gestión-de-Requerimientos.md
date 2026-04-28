@@ -12,21 +12,21 @@ El sistema debe verificar que el correo sea único
 El sistema debe verificar que la contraseña cumpla con la política mínima de seguridad definida
 
 
-##HU2: Como usuario registrado, quiero iniciar sesión para acceder a mi perfil y prácticas.
+### HU2: Como usuario registrado, quiero iniciar sesión para acceder a mi perfil y prácticas.
 Criterios de aceptación
 Existe un formulario de inicio de sesión con correo y contraseña
 La contraseña introducida se compara con el hash almacenado, donde la autenticación falla si no coincide
 Tras autenticación se crea una sesión válida
 
 
-##HU03: Como administrador, quiero poder agregar preguntas de la base de datos para mantener el banco de preguntas actualizado.
+### HU03: Como administrador, quiero poder agregar preguntas de la base de datos para mantener el banco de preguntas actualizado.
 Criterios de aceptación
 El sistema debe permitir asignar la pregunta a una categoría específica
 El sistema debe permitir definir el nivel de dificultad (fácil, medio, difícil)
 El sistema debe impedir agregar preguntas duplicadas
 
 
-##HU04: Como administrador de DevOps, quiero que las contraseñas de los usuarios estén protegidas, para garantizar la seguridad de la información almacenada en la DBS de la plataforma.
+### HU04: Como administrador de DevOps, quiero que las contraseñas de los usuarios estén protegidas, para garantizar la seguridad de la información almacenada en la DBS de la plataforma.
 Criterios de aceptación
 Si un usuario no autenticado intenta acceder, debe ser redirigido al inicio de sesión.
 Solo usuarios autenticados pueden acceder a esta funcionalidad.
@@ -36,7 +36,7 @@ El sistema no debe mostrar preguntas de otras categorías.
 El sistema debe mostrar un mensaje informativo en caso de seleccionar una categoría en la que no existan preguntas todavía.
 
 
-##HU05: Como usuario registrado de DevHub Quiero visualizar preguntas organizadas por categoría tecnológica Para 
+### HU05: Como usuario registrado de DevHub Quiero visualizar preguntas organizadas por categoría tecnológica Para 
 practicar específicamente en el área que quiero mejorar.
 Criterios de aceptación
 Si un usuario no autenticado intenta acceder, debe ser redirigido al inicio de sesión.
@@ -46,7 +46,7 @@ Cada categoría debe mostrarse con su nombre correspondiente.
 El sistema debe mostrar un mensaje informativo si no existen categorías disponibles.
 
 
-##HU06: Como usuario registrado de la plataforma Devhub Quiero filtrar preguntas/ejercicios por nivel (básico, intermedio, avanzado) Para practicar según mi nivel actual y mejorar mis habilidades.
+### HU06: Como usuario registrado de la plataforma Devhub Quiero filtrar preguntas/ejercicios por nivel (básico, intermedio, avanzado) Para practicar según mi nivel actual y mejorar mis habilidades.
 Criterios de aceptación
 El sistema deberá mostrar todas las preguntas/ejercicios de acuerdo al criterio seleccionado.
 El sistema debe recibir la respuesta del usuario.
@@ -55,7 +55,7 @@ Si no hay preguntas/ejercicios, deberá mostrarse un mensaje informativo.
 El sistema deberá registrar los ejercicios realizados.
 
 
-##HU07: Como usuario de Devhub Quiero que la plataforma cargue rápido y sin demoras, incluso cuando haya muchos usuarios conectados al mismo tiempo Para navegar en la página de forma fluida, sin interrupciones ni frustración.
+### HU07: Como usuario de Devhub Quiero que la plataforma cargue rápido y sin demoras, incluso cuando haya muchos usuarios conectados al mismo tiempo Para navegar en la página de forma fluida, sin interrupciones ni frustración.
 Criterios de Aceptación
 El usuario puede visualizar una lista de preguntas de práctica disponibles en la plataforma.
 El usuario puede seleccionar una pregunta y acceder a su enunciado completo.
@@ -63,7 +63,7 @@ La pregunta debe mostrar claramente su contenido y cualquier información adicio
 El sistema debe cargar la pregunta correctamente cuando el usuario la seleccione.
 
 
-##HU08: Como usuario activo de la plataforma Quiero que el sistema esté disponible en todo momento Para poder acceder a mis prácticas y simulaciones sin interrupciones.
+### HU08: Como usuario activo de la plataforma Quiero que el sistema esté disponible en todo momento Para poder acceder a mis prácticas y simulaciones sin interrupciones.
 Criterios de Aceptación
 El usuario puede ingresar una respuesta a una pregunta de práctica.
 El sistema permite enviar la respuesta una vez el usuario la haya completado.
@@ -71,7 +71,7 @@ El sistema registra la respuesta del usuario para su posterior evaluación.
 El usuario recibe una confirmación de que su respuesta fue enviada correctamente.
 
 
-HU09: Como usuario, quiero ver la respuesta correcta de una pregunta después de responderla para comparar mi resultado y aprender de mis errores.
+### HU09: Como usuario, quiero ver la respuesta correcta de una pregunta después de responderla para comparar mi resultado y aprender de mis errores.
 Criterios de Aceptación
 El usuario puede visualizar la respuesta correcta de la pregunta.
 El sistema muestra la respuesta correcta después de que el usuario haya enviado su respuesta.
@@ -79,14 +79,14 @@ La respuesta correcta se presenta de forma clara junto con la pregunta correspon
 El sistema carga correctamente la información de la respuesta desde la base de datos.
 
 
-HU10: Como usuario, quiero agregar una reseña a la pregunta para compartir mi opinión.
+### HU10: Como usuario, quiero agregar una reseña a la pregunta para compartir mi opinión.
 Criterios de Aceptación
 El usuario puede escribir una reseña asociada a una pregunta.
 El sistema permite guardar la reseña en la base de datos.
 El sistema valida que la reseña no esté vacía antes de enviarla.
 La reseña se muestra de forma clara junto con la pregunta correspondiente.
 
-HU11: Como usuario, quiero visualizar las reseñas de una pregunta para conocer las opiniones y comentarios de otros usuarios sobre la pregunta.
+### HU11: Como usuario, quiero visualizar las reseñas de una pregunta para conocer las opiniones y comentarios de otros usuarios sobre la pregunta.
 Criterios de Aceptación
 El usuario puede ver una lista de reseñas asociadas a una pregunta.
 El sistema muestra todas las reseñas disponibles para la pregunta seleccionada.
@@ -95,7 +95,7 @@ Las reseñas se cargan correctamente desde la base de datos.
 El sistema muestra un mensaje si no existen reseñas para la pregunta.
 
 
-HU12: Como usuario, quiero ver el listado de preguntas que ya he respondido, para ver que temas ya he abarcado.
+### HU12: Como usuario, quiero ver el listado de preguntas que ya he respondido, para ver que temas ya he abarcado.
 Criterios de Aceptación
 El usuario puede ver un listado de todas las preguntas que ha respondido
 El sistema muestra únicamente las preguntas respondidas por el usuario
@@ -103,7 +103,7 @@ El listado muestra el enunciado, categoría y dificultad de las preguntas contes
 El listado muestra el estado actualizado cada vez que el usuario acede a la lista
 
 
-HU13: Como usuario, quiero ver cuántas preguntas he respondido sobre el total de preguntas para evidenciar mi progreso.
+### HU13: Como usuario, quiero ver cuántas preguntas he respondido sobre el total de preguntas para evidenciar mi progreso.
 Criterios de Aceptación
 El usuario puede ver el numero de preguntas que ha respondido hasta el momento
 El sistema muestra el total de preguntas disponibles en la plataforma
@@ -113,7 +113,7 @@ El indicador de progreso se actualiza correctamente cada vez que el usuario acce
 El sistema maneja correctamente el caso en que el usuario no haya respondido ninguna pregunta
 
 
-HU14:Como usuario, quiero ganar puntos cada vez que respondo una pregunta correctamente dependiendo su dificultad, para que mi esfuerzo se vea reflejado de manera justa en mi progreso.
+### HU14:Como usuario, quiero ganar puntos cada vez que respondo una pregunta correctamente dependiendo su dificultad, para que mi esfuerzo se vea reflejado de manera justa en mi progreso.
 Criterios de Aceptación
 El sistema asigna puntos al usuario únicamente cuando responde una pregunta correctamente
 El sistema otorga una mayor cantidad de puntos a preguntas de mayor dificultad
@@ -123,7 +123,7 @@ El sistema garantiza que no se asignen puntos por respuestas incorrectas
 El cálculo de puntos es consistente y se aplica correctamente en todos los casos
 
 
-HU15: Como usuario, quiero visualizar mi puntaje total acumulado en mi perfil, para llevar un seguimiento claro de mi progreso dentro de la plataforma.
+### HU15: Como usuario, quiero visualizar mi puntaje total acumulado en mi perfil, para llevar un seguimiento claro de mi progreso dentro de la plataforma.
 Criterios de Aceptación
 El sistema muestra el puntaje total acumulado del usuario en su perfil
 El puntaje mostrado corresponde a la suma de puntos obtenidos por respuestas correctas
@@ -132,7 +132,7 @@ El usuario puede acceder a su perfil y visualizar su puntaje sin errores
 El sistema garantiza que el puntaje mostrado es consistente con los datos almacenados
 
 
-HU16: Como usuario, quiero consultar un ranking de usuarios ordenado por puntaje, para compararme con otros y motivarme a mejorar mi desempeño.
+### HU16: Como usuario, quiero consultar un ranking de usuarios ordenado por puntaje, para compararme con otros y motivarme a mejorar mi desempeño.
 Criterios de Aceptación
 El sistema muestra un ranking de usuarios ordenado de mayor a menor según su puntaje
 El ranking muestra el nombre del usuario y su puntaje total
@@ -141,7 +141,7 @@ El usuario puede acceder al ranking desde la interfaz sin errores
 El sistema garantiza que el orden del ranking refleja correctamente los puntajes almacenados
 
 
-HU17: Como usuario quiero poder ver la pantalla de home para iniciar mi recorrido por devhub.
+### HU17: Como usuario quiero poder ver la pantalla de home para iniciar mi recorrido por devhub.
 Criterios de Aceptación
 El sistema muestra la pantalla de home al usuario cuando accede a la aplicación
 La pantalla de home presenta las opciones principales de navegación de DevHub
@@ -150,7 +150,7 @@ La pantalla de home se carga correctamente con todos sus elementos visuales
 El sistema garantiza que el home es el punto de entrada principal de la aplicación
 
 
-HU18: Como usuario quiero poder comentar en la comunidad para compartir mi experiencia.
+### HU18: Como usuario quiero poder comentar en la comunidad para compartir mi experiencia.
 Criterios de Aceptación
 El sistema permite al usuario escribir y publicar un comentario en la comunidad
 El comentario se muestra correctamente en la sección de comunidad tras ser publicado
@@ -160,7 +160,7 @@ El comentario muestra el nombre del usuario y la fecha de publicación
 El usuario puede visualizar los comentarios de otros usuarios en la comunidad
 
 
-HU19: Como usuario quiero poder ver los comentarios de la comunidad para ver las experiencias de los demás.
+### HU19: Como usuario quiero poder ver los comentarios de la comunidad para ver las experiencias de los demás.
 Criterios de Aceptación
 El sistema muestra la lista de comentarios de la comunidad al usuario
 Los comentarios se muestran ordenados por fecha de publicación
@@ -170,7 +170,7 @@ El sistema garantiza que los comentarios se cargan correctamente desde la base d
 El usuario no necesita estar autenticado para visualizar los comentarios
 
 
-HU20: Como usuario quiero poder ver las preguntas frecuentes para solucionar mis dudas acerca de la plataforma.
+### HU20: Como usuario quiero poder ver las preguntas frecuentes para solucionar mis dudas acerca de la plataforma.
 Criterios de Aceptación
 El sistema muestra la lista de preguntas frecuentes al usuario
 Cada pregunta frecuente muestra su respectiva respuesta
@@ -180,7 +180,7 @@ La sección se carga correctamente con todos sus elementos visuales
 El sistema garantiza que las preguntas frecuentes están actualizadas y son relevantes
 
 
-HU21: Como usuario quiero recibir notificaciones cuando alguien responde a mi comentario para estar al tanto de las interacciones en las preguntas que he comentado.
+### HU21: Como usuario quiero recibir notificaciones cuando alguien responde a mi comentario para estar al tanto de las interacciones en las preguntas que he comentado.
 Criterios de Aceptación
 El sistema notifica al usuario cuando otro usuario responde directamente a su comentario
 La notificación indica quién respondió y en qué pregunta/hilo ocurrió
@@ -189,7 +189,7 @@ El usuario puede acceder a la respuesta directamente desde la notificación
 Solo se notifica al autor del comentario original, no a terceros
 
 
-HU22: Como usuario quiero reaccionar a un comentario para expresar mi opinión de forma rápida sin necesidad de escribir una respuesta.
+### HU22: Como usuario quiero reaccionar a un comentario para expresar mi opinión de forma rápida sin necesidad de escribir una respuesta.
 Criterios de Aceptación
 El usuario autenticado puede agregar una reacción a cualquier comentario
 El sistema muestra el conteo de reacciones visible para todos los usuarios
@@ -198,7 +198,7 @@ El usuario no autenticado puede ver las reacciones pero no puede reaccionar; el 
 Cada usuario solo puede tener una reacción por comentario
 
 
-HU23: Como administrador quiero destacar un comentario para que todos en la comunidad lo vean.
+### HU23: Como administrador quiero destacar un comentario para que todos en la comunidad lo vean.
 Criterios de Aceptación
 El administrador puede marcar y desmarcar cualquier comentario como destacado
 Los comentarios destacados se muestran con un indicador visual diferenciado
@@ -207,7 +207,7 @@ Los comentarios destacados aparecen en una posición prioritaria dentro del hilo
 El sistema permite más de un comentario destacado por hilo si el admin lo decide
 
 
-HU24: Como usuario quiero ver los comentarios más populares para encontrar rápidamente las experiencias y respuestas más valoradas por la comunidad.
+### HU24: Como usuario quiero ver los comentarios más populares para encontrar rápidamente las experiencias y respuestas más valoradas por la comunidad.
 Criterios de Aceptación
 El sistema ofrece una opción para ordenar los comentarios por popularidad además del orden por fecha
 La popularidad se calcula en base a las reacciones recibidas por cada comentario
@@ -216,7 +216,7 @@ El orden por popularidad está disponible tanto para usuarios autenticados como 
 Los comentarios se muestran correctamente reordenados al seleccionar la opción de más populares
 
 
-HU25: Como usuario quiero poder editar mis comentarios para hacer correcciones o agregar información
+### HU25: Como usuario quiero poder editar mis comentarios para hacer correcciones o agregar información
 Criterios de Aceptación
 El sistema permite editar un comentario únicamente al usuario que lo creó
 El comentario editado muestra una indicación visible de que fue modificado (ej: "editado")
@@ -226,7 +226,7 @@ El contenido actualizado se refleja correctamente tras guardar los cambios
 El sistema valida que el comentario editado no esté vacío antes de guardar
 
 
-HU26: Como administrador quiero borrar u ocultar comentarios para evitar comentarios ofensivos o con contenido inapropiado
+### HU26: Como administrador quiero borrar u ocultar comentarios para evitar comentarios ofensivos o con contenido inapropiado
 Criterios de Aceptación
 Solo los usuarios con rol de administrador pueden borrar u ocultar comentarios
 El administrador puede elegir entre dos acciones: eliminar permanentemente u ocultar el comentario
@@ -235,7 +235,7 @@ El administrador puede ver los comentarios ocultos y restaurarlos si lo consider
 La acción se realiza sin necesidad de recargar la página
 El sistema solicita confirmación antes de eliminar un comentario permanentemente
 
-HU27: Como administrador quiero acceder a las funcionalidades de administrador para gestionar DEVHUB
+### HU27: Como administrador quiero acceder a las funcionalidades de administrador para gestionar DEVHUB
 Criterios de Aceptación
 Solo los usuarios con rol de administrador pueden acceder al panel de administración
 El administrador accede al panel desde un enlace o sección visible solo para su rol
