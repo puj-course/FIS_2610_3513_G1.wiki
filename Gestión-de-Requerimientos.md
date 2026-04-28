@@ -216,6 +216,34 @@ El orden por popularidad está disponible tanto para usuarios autenticados como 
 Los comentarios se muestran correctamente reordenados al seleccionar la opción de más populares
 
 
+HU25: Como usuario quiero poder editar mis comentarios para hacer correcciones o agregar información
+Criterios de Aceptación
+El sistema permite editar un comentario únicamente al usuario que lo creó
+El comentario editado muestra una indicación visible de que fue modificado (ej: "editado")
+El usuario puede editar el contenido del comentario sin necesidad de recargar la página
+La edición está disponible solo para usuarios autenticados que sean autores del comentario
+El contenido actualizado se refleja correctamente tras guardar los cambios
+El sistema valida que el comentario editado no esté vacío antes de guardar
+
+
+HU26: Como administrador quiero borrar u ocultar comentarios para evitar comentarios ofensivos o con contenido inapropiado
+Criterios de Aceptación
+Solo los usuarios con rol de administrador pueden borrar u ocultar comentarios
+El administrador puede elegir entre dos acciones: eliminar permanentemente u ocultar el comentario
+Un comentario oculto deja de ser visible para los demás usuarios pero se conserva en el sistema
+El administrador puede ver los comentarios ocultos y restaurarlos si lo considera necesario
+La acción se realiza sin necesidad de recargar la página
+El sistema solicita confirmación antes de eliminar un comentario permanentemente
+
+HU27: Como administrador quiero acceder a las funcionalidades de administrador para gestionar DEVHUB
+Criterios de Aceptación
+Solo los usuarios con rol de administrador pueden acceder al panel de administración
+El administrador accede al panel desde un enlace o sección visible solo para su rol
+El panel muestra las funcionalidades disponibles de gestión (usuarios, comentarios, publicaciones, etc.)
+Si un usuario sin rol de administrador intenta acceder, el sistema le deniega el acceso
+El acceso al panel está protegido tanto en frontend como en backend
+La sesión del administrador sigue las mismas reglas de autenticación que el resto de usuarios
+
 # Actores
 -usuario de la plataforma
 -Administradores de la plataforma
