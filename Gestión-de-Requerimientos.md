@@ -7,6 +7,7 @@ Lean canvas usado como plantilla para estructurar de manera mas viable la idea d
 
 ### HU1: Como estudiante o profesional, quiero registrarme en la plataforma para poder acceder a las funcionalidades de práctica.
 Criterios de aceptación
+
 Existe un formulario de registro que solicita nombre, apellido, contraseña, correo, preferencias y usuario
 El sistema debe verificar que el correo sea único
 El sistema debe verificar que la contraseña cumpla con la política mínima de seguridad definida
@@ -14,6 +15,7 @@ El sistema debe verificar que la contraseña cumpla con la política mínima de 
 
 ### HU2: Como usuario registrado, quiero iniciar sesión para acceder a mi perfil y prácticas.
 Criterios de aceptación
+
 Existe un formulario de inicio de sesión con correo y contraseña
 La contraseña introducida se compara con el hash almacenado, donde la autenticación falla si no coincide
 Tras autenticación se crea una sesión válida
@@ -21,6 +23,7 @@ Tras autenticación se crea una sesión válida
 
 ### HU03: Como administrador, quiero poder agregar preguntas de la base de datos para mantener el banco de preguntas actualizado.
 Criterios de aceptación
+
 El sistema debe permitir asignar la pregunta a una categoría específica
 El sistema debe permitir definir el nivel de dificultad (fácil, medio, difícil)
 El sistema debe impedir agregar preguntas duplicadas
