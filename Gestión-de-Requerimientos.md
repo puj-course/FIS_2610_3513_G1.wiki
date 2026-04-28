@@ -5,28 +5,28 @@ Lean canvas usado como plantilla para estructurar de manera mas viable la idea d
 
 # Casos de Uso / Historias de Usuario
 
-HU1: Como estudiante o profesional, quiero registrarme en la plataforma para poder acceder a las funcionalidades de práctica.
+##HU1: Como estudiante o profesional, quiero registrarme en la plataforma para poder acceder a las funcionalidades de práctica.
 Criterios de aceptación
 Existe un formulario de registro que solicita nombre, apellido, contraseña, correo, preferencias y usuario
 El sistema debe verificar que el correo sea único
 El sistema debe verificar que la contraseña cumpla con la política mínima de seguridad definida
 
 
-HU2: Como usuario registrado, quiero iniciar sesión para acceder a mi perfil y prácticas.
+##HU2: Como usuario registrado, quiero iniciar sesión para acceder a mi perfil y prácticas.
 Criterios de aceptación
 Existe un formulario de inicio de sesión con correo y contraseña
 La contraseña introducida se compara con el hash almacenado, donde la autenticación falla si no coincide
 Tras autenticación se crea una sesión válida
 
 
-HU03: Como administrador, quiero poder agregar preguntas de la base de datos para mantener el banco de preguntas actualizado.
+##HU03: Como administrador, quiero poder agregar preguntas de la base de datos para mantener el banco de preguntas actualizado.
 Criterios de aceptación
 El sistema debe permitir asignar la pregunta a una categoría específica
 El sistema debe permitir definir el nivel de dificultad (fácil, medio, difícil)
 El sistema debe impedir agregar preguntas duplicadas
 
 
-HU04: Como administrador de DevOps, quiero que las contraseñas de los usuarios estén protegidas, para garantizar la seguridad de la información almacenada en la DBS de la plataforma.
+##HU04: Como administrador de DevOps, quiero que las contraseñas de los usuarios estén protegidas, para garantizar la seguridad de la información almacenada en la DBS de la plataforma.
 Criterios de aceptación
 Si un usuario no autenticado intenta acceder, debe ser redirigido al inicio de sesión.
 Solo usuarios autenticados pueden acceder a esta funcionalidad.
@@ -36,7 +36,7 @@ El sistema no debe mostrar preguntas de otras categorías.
 El sistema debe mostrar un mensaje informativo en caso de seleccionar una categoría en la que no existan preguntas todavía.
 
 
-HU05: Como usuario registrado de DevHub Quiero visualizar preguntas organizadas por categoría tecnológica Para 
+##HU05: Como usuario registrado de DevHub Quiero visualizar preguntas organizadas por categoría tecnológica Para 
 practicar específicamente en el área que quiero mejorar.
 Criterios de aceptación
 Si un usuario no autenticado intenta acceder, debe ser redirigido al inicio de sesión.
@@ -46,7 +46,7 @@ Cada categoría debe mostrarse con su nombre correspondiente.
 El sistema debe mostrar un mensaje informativo si no existen categorías disponibles.
 
 
-HU06: Como usuario registrado de la plataforma Devhub Quiero filtrar preguntas/ejercicios por nivel (básico, intermedio, avanzado) Para practicar según mi nivel actual y mejorar mis habilidades.
+##HU06: Como usuario registrado de la plataforma Devhub Quiero filtrar preguntas/ejercicios por nivel (básico, intermedio, avanzado) Para practicar según mi nivel actual y mejorar mis habilidades.
 Criterios de aceptación
 El sistema deberá mostrar todas las preguntas/ejercicios de acuerdo al criterio seleccionado.
 El sistema debe recibir la respuesta del usuario.
@@ -55,7 +55,7 @@ Si no hay preguntas/ejercicios, deberá mostrarse un mensaje informativo.
 El sistema deberá registrar los ejercicios realizados.
 
 
-HU07: Como usuario de Devhub Quiero que la plataforma cargue rápido y sin demoras, incluso cuando haya muchos usuarios conectados al mismo tiempo Para navegar en la página de forma fluida, sin interrupciones ni frustración.
+##HU07: Como usuario de Devhub Quiero que la plataforma cargue rápido y sin demoras, incluso cuando haya muchos usuarios conectados al mismo tiempo Para navegar en la página de forma fluida, sin interrupciones ni frustración.
 Criterios de Aceptación
 El usuario puede visualizar una lista de preguntas de práctica disponibles en la plataforma.
 El usuario puede seleccionar una pregunta y acceder a su enunciado completo.
@@ -63,7 +63,7 @@ La pregunta debe mostrar claramente su contenido y cualquier información adicio
 El sistema debe cargar la pregunta correctamente cuando el usuario la seleccione.
 
 
-HU08: Como usuario activo de la plataforma Quiero que el sistema esté disponible en todo momento Para poder acceder a mis prácticas y simulaciones sin interrupciones.
+##HU08: Como usuario activo de la plataforma Quiero que el sistema esté disponible en todo momento Para poder acceder a mis prácticas y simulaciones sin interrupciones.
 Criterios de Aceptación
 El usuario puede ingresar una respuesta a una pregunta de práctica.
 El sistema permite enviar la respuesta una vez el usuario la haya completado.
