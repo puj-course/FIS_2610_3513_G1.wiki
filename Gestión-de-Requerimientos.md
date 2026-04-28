@@ -252,7 +252,6 @@ La sesión del administrador sigue las mismas reglas de autenticación que el re
 -Administradores de la plataforma
 -estudiante o profesional
 
-# Descripción
 
 # Reglas de negocio
 
