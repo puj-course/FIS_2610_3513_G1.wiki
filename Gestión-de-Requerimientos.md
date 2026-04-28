@@ -5,7 +5,7 @@ Lean canvas usado como plantilla para estructurar de manera mas viable la idea d
 
 # Casos de Uso / Historias de Usuario
 
-##HU1: Como estudiante o profesional, quiero registrarme en la plataforma para poder acceder a las funcionalidades de práctica.
+### HU1: Como estudiante o profesional, quiero registrarme en la plataforma para poder acceder a las funcionalidades de práctica.
 Criterios de aceptación
 Existe un formulario de registro que solicita nombre, apellido, contraseña, correo, preferencias y usuario
 El sistema debe verificar que el correo sea único
