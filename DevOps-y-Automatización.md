@@ -21,7 +21,6 @@ De la misma manera se evidencio que las actas de reunión del sprint planning re
 
 
 
-# Despliegue con Docker
 
 # Gestión de entornos
 
