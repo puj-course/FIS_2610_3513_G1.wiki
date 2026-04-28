@@ -1,12 +1,12 @@
 
 Para automatizar el ciclo de vida de DEVHUB se implementaron 4 diferentes pipelines con el fin de facilitar la continua integración y desarrollo de nuestro proyecto al automatizar la compilación y despliegue en Docker del código fuente así mismo se crearon dos pipelines para facilitar la gestión de proyecto bajo la metodología SCRUM.
 
-# Integración continua
+# Integración continua y Automatización de pruebas
 ## Pipeline CI de código
 El pipeline de Continuous Integration automatiza el proceso de validación del proyecto cada vez que se realizan cambios en el repositorio, se ejecuta cuando se hace push/pull  o pull request a las ramas principales del proyecto(main/develop). Este construye el entorno de backend con java 17 y se ejecutan las pruebas y paralelamente lo mismo con Bun para frontend.
 
 
-# Despliegue con Docker
+# Despliegue con Docker y Gestión de entornos
 ## Pipeline CD
 Este pipeline de continuous Deployment se encarga de automatizar la entrega de la aplicación, es decir, tomar el código que ya fue validado y desplegarlo en un entorno listo para su uso. Esto incluye construir contenedores, levantar servicios con Docker y verificar que la aplicación esté funcionando correctamente después del despliegue.
 
@@ -22,6 +22,5 @@ De la misma manera se evidencio que las actas de reunión del sprint planning re
 
 
 
-# Gestión de entornos
 
-# Automatización de pruebas
+
