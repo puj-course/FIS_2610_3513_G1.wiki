@@ -8,7 +8,7 @@
 
 # Alcance
 
-DevHub es una plataforma digital práctica diseñada para personas interesadas en ingresar, crecer o consolidarse en el sector tecnológico en Colombia 🇨🇴. Surge como respuesta a la brecha existente entre la formación académica tradicional y las exigencias reales del mercado laboral, especialmente en los procesos de selección para roles tecnológicos.
+DevHub es una plataforma digital práctica diseñada para personas interesadas en ingresar, crecer o consolidarse en el sector tecnológico en Colombia. Surge como respuesta a la brecha existente entre la formación académica tradicional y las exigencias reales del mercado laboral, especialmente en los procesos de selección para roles tecnológicos.
 
 La plataforma está orientada a fortalecer habilidades técnicas mediante la práctica constante de preguntas y ejercicios similares a los utilizados en entrevistas reales, permitiendo a los usuarios prepararse de manera estructurada y enfocada según su perfil, intereses y aspiraciones profesionales.
 
