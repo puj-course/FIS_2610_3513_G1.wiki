@@ -42,3 +42,4 @@ AnsweredQuestions, PercentageQuestionsAnswered, TotalQuestionsAnswered (Concrete
 StatisticsService (Context): Brinda el contexto necesario para saber qué estrategia concreta utilizar 
 
 # Separación de capas
+Separacion por modelo vista constrolador.
