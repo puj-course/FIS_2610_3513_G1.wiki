@@ -377,9 +377,57 @@ El acceso al panel está protegido tanto en frontend como en backend
 
 La sesión del administrador sigue las mismas reglas de autenticación que el resto de usuarios
 
+
+
+### HU27: Como usuario del sistema Quiero que se corrijan los errores identificados Para poder utilizar la aplicación de manera estable, segura y sin fallos
+Criterios de aceptación
+
+Los bugs reportados deben ser reproducibles en un entorno de prueba.
+
+Cada error debe ser corregido sin afectar otras funcionalidades del sistema.
+
+
+El sistema debe funcionar correctamente después de aplicar las correcciones.
+
+No deben presentarse nuevamente los errores previamente solucionados (pruebas de regresión).
+
+Los errores críticos deben ser priorizados y corregidos antes del despliegue.
+
+
+### HU28: Cómo usuario quiero que las preguntas un tiempo máximo de respuesta para simular el tiempo límite de una entrevista
+Criterios de aceptación
+
+Cada pregunta debe tener un temporizador visible para el usuario.
+
+El tiempo máximo de respuesta debe ser configurable.
+
+Al finalizar el tiempo, la pregunta debe cerrarse automáticamente.
+
+El sistema debe registrar si el usuario respondió dentro o fuera del tiempo.
+
+El cambio de pregunta debe realizarse automáticamente al agotarse el tiempo.
+
+
+
+### HU29: Como usuario quiere poder borrar mi cuenta para eliminar mi información de la base de datos si no me gusto la aplicación
+Criterios de aceptación
+
+El usuario debe poder solicitar la eliminación de su cuenta desde la aplicación.
+
+El sistema debe solicitar confirmación antes de eliminar la cuenta.
+
+Todos los datos personales del usuario deben ser eliminados de la base de datos.
+
+La cuenta no debe poder ser recuperada después de su eliminación.
+
+El sistema debe cerrar la sesión del usuario una vez eliminada la cuenta.
+
+
 # Actores
 -usuario de la plataforma
+
 -Administradores de la plataforma
+
 -estudiante o profesional
 
 
