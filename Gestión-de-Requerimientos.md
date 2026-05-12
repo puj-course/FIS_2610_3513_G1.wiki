@@ -422,14 +422,5 @@ La cuenta no debe poder ser recuperada después de su eliminación.
 
 El sistema debe cerrar la sesión del usuario una vez eliminada la cuenta.
 
-
-# Actores
--usuario de la plataforma
-
--Administradores de la plataforma
-
--estudiante o profesional
-
-
-# Reglas de negocio
+### HU30: Como usuario quiero poder cambiar la contraseña a traves de sms.
 
