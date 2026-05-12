@@ -362,6 +362,7 @@ La acción se realiza sin necesidad de recargar la página
 
 El sistema solicita confirmación antes de eliminar un comentario permanentemente
 
+
 ### HU27: Como administrador quiero acceder a las funcionalidades de administrador para gestionar DEVHUB
 Criterios de Aceptación
 
@@ -379,13 +380,13 @@ La sesión del administrador sigue las mismas reglas de autenticación que el re
 
 
 
+
 ### HU27: Como usuario del sistema Quiero que se corrijan los errores identificados Para poder utilizar la aplicación de manera estable, segura y sin fallos
 Criterios de aceptación
 
 Los bugs reportados deben ser reproducibles en un entorno de prueba.
 
 Cada error debe ser corregido sin afectar otras funcionalidades del sistema.
-
 
 El sistema debe funcionar correctamente después de aplicar las correcciones.
 
@@ -408,7 +409,6 @@ El sistema debe registrar si el usuario respondió dentro o fuera del tiempo.
 El cambio de pregunta debe realizarse automáticamente al agotarse el tiempo.
 
 
-
 ### HU29: Como usuario quiere poder borrar mi cuenta para eliminar mi información de la base de datos si no me gusto la aplicación
 Criterios de aceptación
 
@@ -421,6 +421,7 @@ Todos los datos personales del usuario deben ser eliminados de la base de datos.
 La cuenta no debe poder ser recuperada después de su eliminación.
 
 El sistema debe cerrar la sesión del usuario una vez eliminada la cuenta.
+
 
 ### HU30: Como usuario quiero poder cambiar la contraseña a traves de sms.
 Criterios de aceptación
@@ -440,4 +441,36 @@ Tras 3 intentos fallidos, el código se invalida automáticamente.
 Al cambiar la contraseña exitosamente, el sistema redirige al login con un mensaje de confirmación.
 
 
+HU31: Como administrador de DevHub Quiero que la plataforma cumpla con los estándares de test de código Para garantizar la calidad, estabilidad y mantenibilidad del software
+Criterios de aceptación
+
+El proyecto debe contar con pruebas unitarias para los módulos principales usando JUnit.
+
+El proyecto debe contar con pruebas de integración para los flujos críticos.
+
+Los mocks y dependencias deben ser gestionados con Mockito.
+
+La cobertura de código debe alcanzar un mínimo del 80%.
+
+Los tests deben ejecutarse automáticamente en cada pull request.
+
+Ningún pull request puede ser mergeado si los tests fallan.
+
+Los resultados de los tests deben ser visibles en el pipeline de CI/CD.
+
+
+HU32: Como administrador de DevHub Quiero generar un postmortem de la plataforma Para documentar lecciones aprendidas y asegurar la continuidad del proyecto tras su vida útil
+Criterios de aceptación
+
+El administrador debe poder generar un documento postmortem desde la plataforma.
+
+El postmortem debe incluir un resumen del ciclo de vida del proyecto.
+
+El postmortem debe documentar los incidentes, errores y decisiones técnicas relevantes.
+
+El postmortem debe incluir lecciones aprendidas y recomendaciones para futuros proyectos.
+
+El documento debe poder ser exportado en formato PDF o similar.
+
+El postmortem debe quedar almacenado y accesible para el equipo.
 
