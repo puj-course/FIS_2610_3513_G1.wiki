@@ -423,4 +423,21 @@ La cuenta no debe poder ser recuperada después de su eliminación.
 El sistema debe cerrar la sesión del usuario una vez eliminada la cuenta.
 
 ### HU30: Como usuario quiero poder cambiar la contraseña a traves de sms.
+Criterios de aceptación
+
+El usuario puede solicitar el cambio desde "Olvidé mi contraseña" eligiendo la opción por SMS.
+
+El sistema envía un código OTP de 6 dígitos al número de teléfono registrado via Twilio.
+
+El código tiene una vigencia de 5 minutos y es de un solo uso.
+
+Si el código es válido, el usuario puede establecer una nueva contraseña.
+
+Si el código es incorrecto o ha expirado, el sistema muestra un mensaje de error con opción a reenviar.
+
+Tras 3 intentos fallidos, el código se invalida automáticamente.
+
+Al cambiar la contraseña exitosamente, el sistema redirige al login con un mensaje de confirmación.
+
+
 
