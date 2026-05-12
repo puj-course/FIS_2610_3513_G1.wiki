@@ -441,7 +441,7 @@ Tras 3 intentos fallidos, el código se invalida automáticamente.
 Al cambiar la contraseña exitosamente, el sistema redirige al login con un mensaje de confirmación.
 
 
-HU31: Como administrador de DevHub Quiero que la plataforma cumpla con los estándares de test de código Para garantizar la calidad, estabilidad y mantenibilidad del software
+### HU31: Como administrador de DevHub Quiero que la plataforma cumpla con los estándares de test de código Para garantizar la calidad, estabilidad y mantenibilidad del software
 Criterios de aceptación
 
 El proyecto debe contar con pruebas unitarias para los módulos principales usando JUnit.
@@ -459,7 +459,7 @@ Ningún pull request puede ser mergeado si los tests fallan.
 Los resultados de los tests deben ser visibles en el pipeline de CI/CD.
 
 
-HU32: Como administrador de DevHub Quiero generar un postmortem de la plataforma Para documentar lecciones aprendidas y asegurar la continuidad del proyecto tras su vida útil
+### HU32: Como administrador de DevHub Quiero generar un postmortem de la plataforma Para documentar lecciones aprendidas y asegurar la continuidad del proyecto tras su vida útil
 Criterios de aceptación
 
 El administrador debe poder generar un documento postmortem desde la plataforma.
