@@ -379,9 +379,7 @@ El acceso al panel está protegido tanto en frontend como en backend
 La sesión del administrador sigue las mismas reglas de autenticación que el resto de usuarios
 
 
-
-
-### HU27: Como usuario del sistema Quiero que se corrijan los errores identificados Para poder utilizar la aplicación de manera estable, segura y sin fallos
+### HU28: Como usuario del sistema Quiero que se corrijan los errores identificados Para poder utilizar la aplicación de manera estable, segura y sin fallos
 Criterios de aceptación
 
 Los bugs reportados deben ser reproducibles en un entorno de prueba.
@@ -395,7 +393,7 @@ No deben presentarse nuevamente los errores previamente solucionados (pruebas de
 Los errores críticos deben ser priorizados y corregidos antes del despliegue.
 
 
-### HU28: Cómo usuario quiero que las preguntas un tiempo máximo de respuesta para simular el tiempo límite de una entrevista
+### HU29: Cómo usuario quiero que las preguntas un tiempo máximo de respuesta para simular el tiempo límite de una entrevista
 Criterios de aceptación
 
 Cada pregunta debe tener un temporizador visible para el usuario.
@@ -409,7 +407,7 @@ El sistema debe registrar si el usuario respondió dentro o fuera del tiempo.
 El cambio de pregunta debe realizarse automáticamente al agotarse el tiempo.
 
 
-### HU29: Como usuario quiere poder borrar mi cuenta para eliminar mi información de la base de datos si no me gusto la aplicación
+### HU30: Como usuario quiere poder borrar mi cuenta para eliminar mi información de la base de datos si no me gusto la aplicación
 Criterios de aceptación
 
 El usuario debe poder solicitar la eliminación de su cuenta desde la aplicación.
@@ -423,7 +421,7 @@ La cuenta no debe poder ser recuperada después de su eliminación.
 El sistema debe cerrar la sesión del usuario una vez eliminada la cuenta.
 
 
-### HU30: Como usuario quiero poder cambiar la contraseña a traves de sms.
+### HU31: Como usuario registrado, quiero cambiar mi contraseña mediante un código enviado por SMS, para recuperar el acceso a mi cuenta de forma segura.
 Criterios de aceptación
 
 El usuario puede solicitar el cambio desde "Olvidé mi contraseña" eligiendo la opción por SMS.
@@ -441,7 +439,7 @@ Tras 3 intentos fallidos, el código se invalida automáticamente.
 Al cambiar la contraseña exitosamente, el sistema redirige al login con un mensaje de confirmación.
 
 
-### HU31: Como administrador de DevHub Quiero que la plataforma cumpla con los estándares de test de código Para garantizar la calidad, estabilidad y mantenibilidad del software
+### HU32: Como administrador de DevHub Quiero que la plataforma cumpla con los estándares de test de código Para garantizar la calidad, estabilidad y mantenibilidad del software
 Criterios de aceptación
 
 El proyecto debe contar con pruebas unitarias para los módulos principales usando JUnit.
@@ -459,7 +457,7 @@ Ningún pull request puede ser mergeado si los tests fallan.
 Los resultados de los tests deben ser visibles en el pipeline de CI/CD.
 
 
-### HU32: Como administrador de DevHub Quiero generar un postmortem de la plataforma Para documentar lecciones aprendidas y asegurar la continuidad del proyecto tras su vida útil
+### HU33: Como administrador de DevHub Quiero generar un postmortem de la plataforma Para documentar lecciones aprendidas y asegurar la continuidad del proyecto tras su vida útil
 Criterios de aceptación
 
 El administrador debe poder generar un documento postmortem desde la plataforma.
