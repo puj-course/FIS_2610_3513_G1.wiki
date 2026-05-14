@@ -40,6 +40,3 @@ En el patrón se encuentran los diferentes roles necesarios para que este funcio
 Statistics (Strategy): La clase declara una interfaz común que es soportada por todos los métodos para obtener el progreso de un usuario dependiendo del contexto que se requiera.
 AnsweredQuestions, PercentageQuestionsAnswered, TotalQuestionsAnswered (Concrete Strategy): Las tres clases implementan la interfaz de Statistics para así soportar el método progress(), de esa manera se puede configurar a través de un mismo método diferentes comportamientos dependiendo de lo que requiera el usuario en el momento.
 StatisticsService (Context): Brinda el contexto necesario para saber qué estrategia concreta utilizar 
-
-# Separación de capas
-Separacion por modelo vista constrolador.
