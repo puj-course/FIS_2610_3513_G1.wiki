@@ -23,4 +23,3 @@ Por otro lado, la base de datos está en MongoDB Atlas y almacena la informació
 Finalmente, como se puede evidenciar, el diagrama resalta cómo se comunican estos componentes entre sí mediante puertos específicos, mostrando una arquitectura distribuida donde cada parte cumple un rol claro dentro del sistema.
 
 
-# Diagramas de comunicación (EBC)
